@@ -1,0 +1,15 @@
+# Mac
+.DS_Store
+
+# IDE
+.idea
+.vscode
+
+# ENV
+.env
+.envrc
+*_rsa
+
+# Golang
+dist/
+vendor/
